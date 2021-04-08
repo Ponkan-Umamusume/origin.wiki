@@ -11,7 +11,7 @@ https://note.com/earman178/n/n19a8dc5c1b32
 
 したがって数百程度のずれは当然起こりうるものとして、参考までにご利用ください。
 
-  <script language="javascript" type="text/javascript">
+```<script language="javascript" type="text/javascript">
     const showMessage = () => {
       const textbox = document.getElementById("input-message");
       const inputValue = textbox.value;
@@ -21,4 +21,4 @@ https://note.com/earman178/n/n19a8dc5c1b32
       //出力用のp要素にメッセージを表示
       document.getElementById("output-message").innerHTML = output;
     }
-  </script>
+  </script>```
